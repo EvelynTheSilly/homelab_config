@@ -5,7 +5,7 @@
 }: {
   flake.nixosModules.container_personal_homepage = {...}: {
     virtualisation.oci-containers.containers.homepage = {
-      image = "registry.eve.home/homepage:latest";
+      image = "registry/homepage:latest";
       extraOptions = [
         "--network=caddy"
         "--pull=always"
