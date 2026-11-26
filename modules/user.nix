@@ -16,21 +16,25 @@
     };
 
     # Install some packages
-    environment.systemPackages = with pkgs; [
-      docker
-      git
-      github-cli
-      networkmanager
-      zellij
-      aria2
-      transmission_4
-      cowsay
-      lolcat
-      figlet
-    ] ++ (with inputs.nix_common.packages; [
-      helix
-      nushell
-    ]);
+    environment.systemPackages = with pkgs;
+      [
+        docker
+        git
+        github-cli
+        networkmanager
+        zellij
+        aria2
+        transmission_4
+        cowsay
+        lolcat
+        figlet
+      ]
+      ++ (with inputs.nix_common.packages; [
+        helix
+        nushell
+      ]);
+
+    nix.settings.require-sigs = false;
 
     system.stateVersion = "26.05";
   };
