@@ -7,37 +7,23 @@
     Caddyfile = pkgs.writeTextFile {
       name = "Caddyfile";
       text = ''
-        eve.software {
-            reverse_proxy homepage:8000
+        #eve.software {
+        #  reverse_proxy homepage:8000
+        #}
+
+        #dev.eve.software {
+        #  reverse_proxy dev:8000
+        #}
+
+        pihole.eve.software {
+          basic_auth {
+            eve $2a$12$cPqMIXIeSUv/LuhxPPyG.eSdZUBqn2tbNkGMbO0JD5TeI9B0roYIq
+          }
+          reverse_proxy pihole:80
         }
 
-        dev.eve.software {
-            reverse_proxy dev:8000
-        }
-
-        pihole.home {
-            reverse_proxy pihole:80
-            tls internal
-        }
-
-        jellyfin.home {
-           reverse_proxy jellyfin:8096
-        tls internal
-        }
-
-        registry.eve.home {
-            reverse_proxy registry:5000
-            tls internal
-        }
-
-        eve.home {
-            reverse_proxy homepage:8000
-            tls internal
-        }
-
-        homarr.home {
-            reverse_proxy homarr:7575
-            tls internal
+        owui.eve.software {
+          reverse_proxy openwebui:8080
         }
       '';
     };
