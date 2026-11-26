@@ -3,10 +3,7 @@
   inputs,
   ...
 }: {
-  flake.nixosModules.container_homarr = {
-    config,
-    ...
-  }: {
+  flake.nixosModules.container_homarr = {config, ...}: {
     virtualisation.oci-containers.containers.homarr = {
       image = "ghcr.io/homarr-labs/homarr:latest";
       environmentFiles = [

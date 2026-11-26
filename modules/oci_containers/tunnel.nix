@@ -3,10 +3,7 @@
   inputs,
   ...
 }: {
-  flake.nixosModules.container_tunnel = {
-    config,
-    ...
-  }: {
+  flake.nixosModules.container_tunnel = {config, ...}: {
     virtualisation.oci-containers.containers.cloudflared = {
       image = "cloudflare/cloudflared:latest";
       environmentFiles = [

@@ -3,10 +3,7 @@
   inputs,
   ...
 }: {
-  flake.nixosModules.container_pihole = {
-    config,
-    ...
-  }: {
+  flake.nixosModules.container_pihole = {config, ...}: {
     virtualisation.oci-containers.containers.pihole = {
       image = "pihole/pihole:latest";
       ports = [

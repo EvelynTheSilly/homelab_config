@@ -3,7 +3,7 @@
   inputs,
   ...
 }: {
-  flake.nixosModules.homelabConfiguration = { ... }: {
+  flake.nixosModules.homelabConfiguration = {...}: {
     networking.hostName = "homelab";
 
     nix.settings.experimental-features = ["nix-command" "flakes"];

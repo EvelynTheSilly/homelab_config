@@ -3,10 +3,7 @@
   inputs,
   ...
 }: {
-  flake.nixosModules.ddClinet = {
-    config,
-    ...
-  }: {
+  flake.nixosModules.ddClinet = {config, ...}: {
     services.ddclient = {
       enable = true;
       protocol = "cloudflare";
