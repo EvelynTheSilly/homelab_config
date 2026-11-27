@@ -20,6 +20,15 @@
       self.nixosModules.container_llama
       self.nixosModules.container_openwebui
       self.nixosModules.container_caddy
+
+      # for downloading legitimate public domain documentaries ofcourse
+      self.nixosModules.container_radarr
+      self.nixosModules.container_prowlarr
+      self.nixosModules.container_transmission
+
+      # for watching above mentioned documentaries
+      self.nixosModules.container_jellyfin
+
       #self.nixosModules.container_dev_container
       #self.nixosModules.container_registry
       #self.nixosModules.container_personal_homepage

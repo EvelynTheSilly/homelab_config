@@ -15,6 +15,29 @@
         #  reverse_proxy dev:8000
         #}
 
+        transmission.eve.software {
+          reverse_proxy transmission:9091
+        }
+        
+        jellyfin.eve.software {
+          reverse_proxy jellyfin:8096
+        }
+
+        radarr.eve.software {
+          basic_auth {
+            eve $2a$12$cPqMIXIeSUv/LuhxPPyG.eSdZUBqn2tbNkGMbO0JD5TeI9B0roYIq
+          }
+          reverse_proxy radarr:7878
+        }
+
+
+        prowlarr.eve.software {
+          basic_auth {
+            eve $2a$12$cPqMIXIeSUv/LuhxPPyG.eSdZUBqn2tbNkGMbO0JD5TeI9B0roYIq
+          }
+          reverse_proxy prowlarr:9696
+        }
+
         pihole.eve.software {
           basic_auth {
             eve $2a$12$cPqMIXIeSUv/LuhxPPyG.eSdZUBqn2tbNkGMbO0JD5TeI9B0roYIq
