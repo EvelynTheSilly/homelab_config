@@ -13,7 +13,7 @@
       volumes = [
         "/home/evelyn/media/config/jellyfin:/config"
         "/home/evelyn/jellyfin_cache:/cache"
-        "/home/evelyn/media/library/movies:/media"
+        "/home/evelyn/media/library:/media"
       ];
       extraOptions = ["--network=caddy"];
       autoStart = true;

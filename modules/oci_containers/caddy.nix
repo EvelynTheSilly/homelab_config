@@ -30,6 +30,12 @@
           reverse_proxy radarr:7878
         }
 
+        sonarr.eve.software {
+          basic_auth {
+            eve $2a$12$cPqMIXIeSUv/LuhxPPyG.eSdZUBqn2tbNkGMbO0JD5TeI9B0roYIq
+          }
+          reverse_proxy sonarr:8989
+        }
 
         prowlarr.eve.software {
           basic_auth {

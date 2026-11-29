@@ -23,6 +23,7 @@
 
       # for downloading legitimate public domain documentaries ofcourse
       self.nixosModules.container_radarr
+      self.nixosModules.container_sonarr
       self.nixosModules.container_prowlarr
       self.nixosModules.container_transmission
 
