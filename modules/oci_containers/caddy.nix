@@ -18,7 +18,7 @@
         transmission.eve.software {
           reverse_proxy transmission:9091
         }
-        
+
         jellyfin.eve.software {
           reverse_proxy jellyfin:8096
         }
@@ -53,6 +53,10 @@
 
         owui.eve.software {
           reverse_proxy openwebui:8080
+        }
+
+        status.eve.software {
+          reverse_proxy uptime_kuma:3001
         }
       '';
     };

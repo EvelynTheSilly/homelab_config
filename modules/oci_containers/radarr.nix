@@ -5,7 +5,7 @@
 }: {
   flake.nixosModules.container_radarr = {...}: {
     virtualisation.oci-containers.containers.radarr = {
-      image = "lscr.io/linuxserver/radarr:latest"; 
+      image = "lscr.io/linuxserver/radarr:latest";
       ports = [
       ];
       environment = {

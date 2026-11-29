@@ -5,7 +5,7 @@
 }: {
   flake.nixosModules.container_sonarr = {...}: {
     virtualisation.oci-containers.containers.sonarr = {
-      image = "lscr.io/linuxserver/sonarr:latest"; 
+      image = "lscr.io/linuxserver/sonarr:latest";
       ports = [
       ];
       environment = {

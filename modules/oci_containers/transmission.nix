@@ -5,7 +5,7 @@
 }: {
   flake.nixosModules.container_transmission = {...}: {
     virtualisation.oci-containers.containers.transmission = {
-      image = "lscr.io/linuxserver/transmission:latest"; 
+      image = "lscr.io/linuxserver/transmission:latest";
       ports = [
       ];
       environment = {
