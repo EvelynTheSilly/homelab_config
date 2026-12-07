@@ -40,8 +40,10 @@
       ];
 
       cmd = [
-        "-m"
-        "/models/active_model.gguf"
+        "--models-dir"
+        "/models"
+        "--models-max"
+        "1"
         "--host"
         "0.0.0.0"
         "--port"
@@ -51,7 +53,14 @@
         "-c"
         "16384"
         "-np"
-        "4"
+        "1"
+        # Quantized KV cache (q8_0) + flash attention so 16k fits in ~4 GB.
+        "-fa"
+        "on"
+        "--cache-type-k"
+        "q8_0"
+        "--cache-type-v"
+        "q8_0"
       ];
       autoStart = true;
     };
