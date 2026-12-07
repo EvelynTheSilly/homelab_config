@@ -6,7 +6,7 @@
   flake.nixosModules.container_email = {...}: {
     virtualisation.oci-containers.containers.email = {
       image = "stalwartlabs/stalwart:v1"; 
-      ports = 
+      ports = [
         "25:25"
       ];
       environment = {
