@@ -4,6 +4,7 @@
   ...
 }: {
   flake.nixosModules.container_jellyfin = {...}: {
+    homelab.ociContainers.requireBulkMount = ["jellyfin"];
     virtualisation.oci-containers.containers.jellyfin = {
       image = "jellyfin/jellyfin";
       ports = [
@@ -11,9 +12,9 @@
       environment = {
       };
       volumes = [
-        "/home/evelyn/media/config/jellyfin:/config"
+        "/home/evelyn/container_configs/jellyfin:/config"
         "/home/evelyn/jellyfin_cache:/cache"
-        "/home/evelyn/media/library:/media"
+        "/mnt/bulk/media/library:/media"
       ];
       extraOptions = ["--network=caddy"];
       autoStart = true;

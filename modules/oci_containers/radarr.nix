@@ -4,6 +4,7 @@
   ...
 }: {
   flake.nixosModules.container_radarr = {...}: {
+    homelab.ociContainers.requireBulkMount = ["radarr"];
     virtualisation.oci-containers.containers.radarr = {
       image = "lscr.io/linuxserver/radarr:latest";
       ports = [
@@ -14,9 +15,9 @@
         PGID = "100";
       };
       volumes = [
-        "/home/evelyn/media/config/radarr:/config"
-        "/home/evelyn/media/:/data"
-        "/home/evelyn/media/torrents:/downloads"
+        "/home/evelyn/container_configs/radarr:/config"
+        "/mnt/bulk/media/:/data"
+        "/mnt/bulk/torrents:/downloads"
       ];
       extraOptions = ["--network=caddy"];
       autoStart = true;

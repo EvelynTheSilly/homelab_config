@@ -4,6 +4,7 @@
   ...
 }: {
   flake.nixosModules.container_transmission = {...}: {
+    homelab.ociContainers.requireBulkMount = ["transmission"];
     virtualisation.oci-containers.containers.transmission = {
       image = "lscr.io/linuxserver/transmission:latest";
       ports = [
@@ -16,9 +17,8 @@
         PASS = "i_am_a_dog";
       };
       volumes = [
-        "/home/evelyn/media/config/transmission:/config"
-        "/home/evelyn/media:/data"
-        "/home/evelyn/media/torrents:/downloads"
+        "/home/evelyn/container_configs/transmission:/config"
+        "/mnt/bulk/torrents:/downloads"
       ];
       extraOptions = ["--network=caddy"];
       autoStart = true;

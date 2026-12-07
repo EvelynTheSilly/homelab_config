@@ -4,6 +4,7 @@
   ...
 }: {
   flake.nixosModules.container_prowlarr = {...}: {
+    homelab.ociContainers.requireBulkMount = ["prowlarr"];
     virtualisation.oci-containers.containers.prowlarr = {
       image = "lscr.io/linuxserver/prowlarr:latest";
       ports = [
@@ -14,7 +15,7 @@
         PGID = "100";
       };
       volumes = [
-        "/home/evelyn/media/config/prowlarr:/config"
+        "/home/evelyn/container_configs/prowlarr:/config"
       ];
       extraOptions = ["--network=caddy"];
       autoStart = true;
