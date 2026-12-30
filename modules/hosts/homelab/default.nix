@@ -23,14 +23,16 @@
       self.nixosModules.container_llama
       self.nixosModules.container_openwebui
 
-      # for downloading legitimate public domain documentaries ofcourse
+      # downloading 
+      self.nixosModules.container_shelfarr
       self.nixosModules.container_radarr
       self.nixosModules.container_sonarr
       self.nixosModules.container_prowlarr
       self.nixosModules.container_transmission
 
-      # for watching above mentioned documentaries
+      # consuming
       self.nixosModules.container_jellyfin
+      self.nixosModules.container_audiobookshelf
 
       self.nixosModules.container_kuma
 

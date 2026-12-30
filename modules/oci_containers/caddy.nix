@@ -23,24 +23,23 @@
           reverse_proxy jellyfin:8096
         }
 
+        audiobookshelf.eve.software {
+          reverse_proxy audiobookshelf:80
+        }
+
+        shelfarr.eve.software {
+          reverse_proxy shelfarr:80
+        }
+
         radarr.eve.software {
-          basic_auth {
-            eve $2a$12$cPqMIXIeSUv/LuhxPPyG.eSdZUBqn2tbNkGMbO0JD5TeI9B0roYIq
-          }
           reverse_proxy radarr:7878
         }
 
         sonarr.eve.software {
-          basic_auth {
-            eve $2a$12$cPqMIXIeSUv/LuhxPPyG.eSdZUBqn2tbNkGMbO0JD5TeI9B0roYIq
-          }
           reverse_proxy sonarr:8989
         }
 
         prowlarr.eve.software {
-          basic_auth {
-            eve $2a$12$cPqMIXIeSUv/LuhxPPyG.eSdZUBqn2tbNkGMbO0JD5TeI9B0roYIq
-          }
           reverse_proxy prowlarr:9696
         }
 
