@@ -5,7 +5,7 @@
 }: {
   flake.nixosModules.container_template = {...}: {
     virtualisation.oci-containers.containers.my-container = {
-      image = "foo/bar:latest"; # 🔁 Change this per service
+      image = "foo/bar:latest"; 
       ports = [
       ];
       environment = {
